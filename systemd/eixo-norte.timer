@@ -1,0 +1,11 @@
+[Unit]
+Description=Dispara o pipeline Eixo Norte às 08:00 e 16:00 (BRT)
+
+[Timer]
+OnCalendar=*-*-* 08:00:00
+OnCalendar=*-*-* 16:00:00
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

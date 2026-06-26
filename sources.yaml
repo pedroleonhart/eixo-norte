@@ -1,0 +1,68 @@
+default_window_days: 30
+
+# Municípios do recorte (Região dos Carajás / Sudeste do Pará)
+territory_municipalities:
+  - Parauapebas
+  - Ourilândia do Norte
+  - Curionópolis
+  - Canaã dos Carajás
+  - Eldorado do Carajás
+  - Marabá
+
+territory_keywords:
+  - Carajás
+  - Parauapebas
+  - Ourilândia
+  - Curionópolis
+  - Canaã
+  - Eldorado do Carajás
+  - Marabá
+  - Sudeste do Pará
+  - Pará
+
+sources:
+  - name: "INMET - Avisos"
+    id: "inmet_avisos"
+    type: "climatico"
+    category_hint: "Climático"
+    enabled: true
+    url: "https://avisos.inmet.gov.br/"
+    weight: 1.0
+
+  - name: "Portal CR2 - Leis Eldorado"
+    id: "portalcr2_eldorado_leis"
+    type: "politico_institucional"
+    category_hint: "Político local"
+    enabled: true
+    url: "https://www.portalcr2.com.br/leis-e-atos/leis-eldorado-do-carajas"
+    weight: 1.0
+
+  - name: "Repórter Brasil - Mineração"
+    id: "reporter_brasil_mineracao"
+    type: "midia"
+    category_hint: "Crise"
+    enabled: true
+    url: "https://reporterbrasil.org.br/tags/mineracao/"
+    weight: 1.0
+
+  # Instagram – stubs (coleta real a implementar depois)
+  - name: "INFOPEBAS Instagram"
+    id: "ig_infopebas"
+    type: "instagram"
+    category_hint: "Crise"
+    enabled: true
+    url: "https://www.instagram.com/infopebas/"
+
+  - name: "Metabase Carajás Instagram"
+    id: "ig_metabase_carajas"
+    type: "instagram"
+    category_hint: "Crise"
+    enabled: true
+    url: "https://www.instagram.com/metabasecarajas/"
+
+  - name: "Câmara de Parauapebas Instagram"
+    id: "ig_camara_parauapebas"
+    type: "instagram"
+    category_hint: "Político local"
+    enabled: true
+    url: "https://www.instagram.com/camaradeparauapebas/"

@@ -1,0 +1,42 @@
+{
+  "validatedSources": 6,
+  "events": [
+    {
+      "title": "INMET · aviso de chuvas intensas para o Sudeste do Pará",
+      "type": "Climático",
+      "date": "23 jun 2026",
+      "place": "Parauapebas, PA",
+      "summary": "Aviso meteorológico de acumulado de chuva com potencial impacto operacional no recorte monitorado.",
+      "latitude": -6.0678,
+      "longitude": -49.9022
+    },
+    {
+      "title": "Repórter Brasil · tensão em torno de bloqueio na EFC",
+      "type": "Social / Fiscalização",
+      "date": "22 jun 2026",
+      "place": "Marabá, PA",
+      "summary": "Reportagem aponta mobilização e risco de bloqueio ao longo da Estrada de Ferro Carajás.",
+      "latitude": -5.3811,
+      "longitude": -49.1323
+    },
+    {
+      "title": "Eldorado do Carajás · nova lei municipal sobre royalties da mineração",
+      "type": "Político",
+      "date": "20 jun 2026",
+      "place": "Eldorado do Carajás, PA",
+      "summary": "Portal CR2 registra ato normativo relacionado a CFEM e repasses da atividade mineradora.",
+      "latitude": -6.1048,
+      "longitude": -49.3552
+    },
+    {
+      "title": "Operação logística da VALE no complexo S11D",
+      "type": "Operacional",
+      "date": "19 jun 2026",
+      "place": "Canaã dos Carajás, PA",
+      "summary": "Atualização operacional sobre produção e escoamento de minério no complexo S11D.",
+      "latitude": -6.4966,
+      "longitude": -49.8777
+    }
+  ],
+  "generatedAt": "2026-06-24T18:00:00Z"
+}

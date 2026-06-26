@@ -1,0 +1,12 @@
+[Unit]
+Description=Pipeline de monitoramento Eixo Norte (Carajás / VALE)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Ajuste User= para o dono de /opt/eixo-norte (substitua SEU_USUARIO)
+User=SEU_USUARIO
+WorkingDirectory=/opt/eixo-norte
+ExecStart=/opt/eixo-norte/.venv/bin/python /opt/eixo-norte/monitor_daily_dashboard_blocks.py
+TimeoutStartSec=600
